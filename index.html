@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gokulakannan A | Gold Loan Officer</title>
+<meta name="description" content="Portfolio of Gokulakannan A, Gold Loan Officer in Tiruppur with 3+ years in branch banking, gold valuation and credit risk assessment.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#c8102e; --deep:#7d0a1c; --ink:#0e0e10; --panel:#17171a; --bone:#f5f1ea; --mute:#b9b4ab; --gold:#f2b705;
+  --display:'Bangers','Impact','Arial Narrow',sans-serif; --body:'Rubik','Segoe UI',Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--ink);color:var(--bone);line-height:1.6;font-size:17px;
+  background-image:radial-gradient(rgba(200,16,46,.16) 1.2px,transparent 1.4px);background-size:18px 18px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:.04em;line-height:1.05}
+h2{font-size:clamp(2.2rem,5vw,3.4rem);color:var(--bone);display:inline-block;background:var(--red);padding:.1em .45em;
+  transform:rotate(-1.5deg);box-shadow:6px 6px 0 #000;margin-bottom:34px}
+
+nav{position:sticky;top:0;z-index:10;background:#000;border-bottom:3px solid var(--red)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
+nav b{font-family:var(--display);font-size:1.5rem;letter-spacing:.06em;color:var(--red)}
+nav ul{display:flex;gap:18px;list-style:none;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:500;font-size:.95rem}
+nav a:hover{color:var(--gold)}
+
+/* hero */
+.hero{padding:56px 0 70px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.hero h1{font-size:clamp(3.2rem,9vw,6.4rem);color:var(--bone);text-shadow:5px 5px 0 var(--red)}
+.role{font-family:var(--display);font-size:clamp(1.5rem,3.4vw,2.2rem);color:var(--gold);letter-spacing:.06em;margin:8px 0 18px}
+.hero p.lead{max-width:48ch;color:var(--mute)}
+.bubble{position:relative;display:inline-block;background:var(--bone);color:#111;padding:12px 18px;border:3px solid #000;border-radius:18px;
+  font-weight:700;margin-bottom:22px;box-shadow:4px 4px 0 var(--red)}
+.bubble:after{content:"";position:absolute;left:30px;bottom:-16px;border:9px solid transparent;border-top:16px solid #000;border-bottom:0}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+.btn{font-family:var(--display);font-size:1.3rem;letter-spacing:.06em;text-decoration:none;padding:10px 22px;border:3px solid #000;
+  background:var(--red);color:var(--bone);box-shadow:5px 5px 0 #000;transition:transform .12s,box-shadow .12s}
+.btn.alt{background:var(--bone);color:#111}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 #000}
+.mask{width:100%;max-width:380px;margin:0 auto;display:block;filter:drop-shadow(8px 8px 0 #000)}
+.hint{text-align:center;color:var(--mute);font-size:.85rem;margin-top:10px}
+
+/* stats */
+.stats{background:var(--red);border-block:4px solid #000;transform:skewY(-1.2deg);margin:10px 0 50px}
+.stats .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding-top:22px;padding-bottom:22px;transform:skewY(1.2deg)}
+.stat{text-align:center}
+.stat b{display:block;font-family:var(--display);font-size:clamp(2.4rem,6vw,4rem);line-height:1;text-shadow:3px 3px 0 #000}
+.stat span{font-weight:500;font-size:.95rem}
+
+section{padding:36px 0 54px}
+.about p{max-width:68ch;margin-bottom:14px}
+.about p.note{color:var(--mute);font-style:italic}
+
+/* comic panels */
+.panels{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.panel{background:var(--panel);border:4px solid #000;box-shadow:7px 7px 0 var(--red);padding:22px;position:relative}
+.panel.wide{grid-column:1/-1}
+.panel .when{display:inline-block;font-family:var(--display);letter-spacing:.06em;background:var(--gold);color:#111;padding:2px 12px;border:2px solid #000;margin-bottom:10px;transform:rotate(-1deg)}
+.panel h3{font-size:1.7rem;color:var(--bone)}
+.panel .org{color:var(--red);font-weight:700;margin-bottom:10px}
+.panel ul{padding-left:20px;color:var(--mute)}
+.panel li{margin-bottom:6px}
+.panel p{color:var(--mute)}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.skill{background:var(--panel);border:3px solid #000;padding:16px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.skill b{font-weight:700}
+.skill small{display:block;color:var(--mute);font-size:.85rem}
+.pips{display:flex;gap:5px}
+.pips i{width:14px;height:14px;border-radius:50%;background:#333;border:2px solid #000}
+.pips i.on{background:var(--red);box-shadow:inset -2px -2px 0 var(--deep)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{background:var(--bone);color:#111;font-weight:700;padding:6px 16px;border:3px solid #000;border-radius:30px;box-shadow:3px 3px 0 var(--red)}
+
+/* contact */
+.contact{text-align:center;background:var(--red);border-top:5px solid #000;padding:60px 0 50px;margin-top:20px}
+.contact h2{background:#000;box-shadow:6px 6px 0 var(--deep)}
+.contact p{max-width:46ch;margin:0 auto 24px}
+.links{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+.contact .btn{background:var(--bone);color:#111}
+.contact .btn.alt{background:#000;color:var(--bone)}
+footer{background:#000;text-align:center;padding:18px;color:var(--mute);font-size:.85rem}
+
+@media(max-width:760px){
+  .hero .wrap{grid-template-columns:1fr}
+  .mask{max-width:260px;order:-1}
+  .panels{grid-template-columns:1fr}
+  .stats .wrap{grid-template-columns:1fr}
+  nav ul{gap:12px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <b>G.A.</b>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#missions">Experience</a></li>
+      <li><a href="#school">Education</a></li>
+      <li><a href="#powers">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="bubble">Hi. Yes, I'm a banker. Please stay calm.</div>
+      <h1>Gokulakannan A</h1>
+      <div class="role">Gold Loan Officer</div>
+      <p class="lead">3+ years in branch banking, gold valuation and credit risk assessment. I keep high-value portfolios safe, customers happy and every file RBI-compliant.</p>
+      <div class="btns">
+        <a class="btn" href="#contact">Hire me</a>
+        <a class="btn alt" href="#missions">See my track record</a>
+      </div>
+    </div>
+    <div>
+      <svg class="mask" id="mask" viewBox="0 0 300 340" role="img" aria-label="Deadpool style mask whose eyes follow your cursor">
+        <path d="M150 12C70 12 28 78 30 170c2 90 52 152 120 152s118-62 120-152C272 78 230 12 150 12Z" fill="#c8102e" stroke="#000" stroke-width="8"/>
+        <path d="M150 20c-6 60-6 120 0 296" stroke="#7d0a1c" stroke-width="3" fill="none"/>
+        <path d="M60 80c30 30 60 40 90 44M240 80c-30 30-60 40-90 44" stroke="#7d0a1c" stroke-width="3" fill="none"/>
+        <g id="patchL"><path d="M44 150c4-34 40-52 82-34 24 10 26 40 12 62-14 22-62 28-84-2-8-8-12-16-10-26Z" fill="#000"/>
+          <path d="M56 152c4-24 32-36 64-24 16 6 16 26 8 40-12 16-48 20-62 0-4-6-12-8-10-16Z" fill="#fff"/></g>
+        <g id="patchR"><path d="M256 150c-4-34-40-52-82-34-24 10-26 40-12 62 14 22 62 28 84-2 8-8 12-16 10-26Z" fill="#000"/>
+          <path d="M244 152c-4-24-32-36-64-24-16 6-16 26-8 40 12 16 48 20 62 0 4-6 12-8 10-16Z" fill="#fff"/></g>
+        <circle class="pupil" cx="98" cy="154" r="7" fill="#000"/>
+        <circle class="pupil" cx="202" cy="154" r="7" fill="#000"/>
+        <path d="M110 262c26 14 54 14 80 0" stroke="#7d0a1c" stroke-width="4" fill="none" stroke-linecap="round"/>
+      </svg>
+      <p class="hint">Move your cursor. He's watching your portfolio too.</p>
+    </div>
+  </div>
+</header>
+
+<div class="stats" aria-label="Career highlights">
+  <div class="wrap">
+    <div class="stat"><b>3+</b><span>years in gold loans</span></div>
+    <div class="stat"><b>65%</b><span>team revenue boost through leadership</span></div>
+    <div class="stat"><b>100%</b><span>adherence to RBI guidelines</span></div>
+  </div>
+</div>
+
+<main>
+<section id="about" class="about">
+  <div class="wrap">
+    <h2>The origin story</h2>
+    <p>I'm a Gold Loan Specialist from Tiruppur, Tamil Nadu. My work sits where branch banking, gold valuation and credit risk meet: assessing collateral, approving the right loans and keeping portfolios secure.</p>
+    <p>I'm good at growing business, cross-selling, keeping customers for the long run and managing secure collateral. I lead teams, and I've seen team revenue rise by 65% under my leadership.</p>
+    <p class="note">Maximum effort, minimum risk. Also, I'm not actually immortal, which is why I double-check every valuation.</p>
+  </div>
+</section>
+
+<section id="missions">
+  <div class="wrap">
+    <h2>Missions so far</h2>
+    <div class="panels">
+      <article class="panel">
+        <span class="when">05/2026 to Present</span>
+        <h3>Gold Loan Officer</h3>
+        <div class="org">Ujjivan Small Finance Bank · Tiruppur</div>
+        <p>My current post, handling gold loans at the bank's Tiruppur branch.</p>
+      </article>
+      <article class="panel">
+        <span class="when">01/2023 to 05/2026</span>
+        <h3>Gold Loan Incharge</h3>
+        <div class="org">Shriram Finance Limited · Tiruppur</div>
+        <p>Ran gold loan operations end to end, using leadership and financial-industry knowledge to keep processes efficient and effective.</p>
+      </article>
+      <article class="panel wide">
+        <h3>What I did at Shriram</h3>
+        <ul>
+          <li>Oversaw all aspects of gold loan operations.</li>
+          <li>Managed a team of loan officers and support staff.</li>
+          <li>Conducted thorough evaluations and assessments of loan applications.</li>
+          <li>Maintained accurate records and documentation for all loans.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="school">
+  <div class="wrap">
+    <h2>Training montage</h2>
+    <div class="panels">
+      <article class="panel wide">
+        <span class="when">2017 to 2020</span>
+        <h3>Bachelor of Commerce</h3>
+        <div class="org">Pasumpon Muthuramalinga Thevar College, Usilampatti</div>
+        <p>Madurai Kamaraj University, Madurai.</p>
+      </article>
+      <article class="panel">
+        <span class="when">2016 to 2017</span>
+        <h3>12th Standard</h3>
+        <div class="org">Chinnasamy Ammal Hr. Sec. School, Tiruppur</div>
+      </article>
+      <article class="panel">
+        <span class="when">2014 to 2015</span>
+        <h3>10th Standard</h3>
+        <div class="org">Chinnasamy Ammal Hr. Sec. School, Tiruppur</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="powers">
+  <div class="wrap">
+    <h2>Superpowers</h2>
+    <div class="skills" id="skills"></div>
+    <div class="chips" aria-label="Languages and hobbies">
+      <span class="chip">Tamil</span><span class="chip">English</span><span class="chip">Malayalam</span>
+    </div>
+    <h2 style="margin-top:50px;font-size:clamp(1.8rem,4vw,2.6rem)">Off-duty</h2>
+    <div class="chips">
+      <span class="chip">Photography</span><span class="chip">Reading</span><span class="chip">Traveling</span><span class="chip">Swimming</span><span class="chip">Bike riding</span>
+    </div>
+  </div>
+</section>
+</main>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Let's talk</h2>
+    <p>Need a gold loan officer who protects the collateral, grows the book and follows the rules? Say hello. No tacos required.</p>
+    <div class="links">
+      <a class="btn" href="mailto:gokulakannan262328@gmail.com">Email me</a>
+      <a class="btn alt" href="tel:+916381108150">Call 6381108150</a>
+    </div>
+    <p style="margin-top:22px">Tiruppur, India</p>
+  </div>
+</section>
+
+<footer>© 2026 Gokulakannan A. Not affiliated with Marvel. Just a fan with a good credit eye.</footer>
+
+<script>
+(function(){
+  var data=[["Strategic Planning","Experienced",3],["Problem Solving","Experienced",3],["Decision Making","Experienced",3],
+            ["Business Development","Skillful",4],["Team Building","Expert",5],["Communication","Expert",5]];
+  var box=document.getElementById('skills');
+  data.forEach(function(s){
+    var d=document.createElement('div');d.className='skill';
+    var pips='';for(var i=1;i<=5;i++)pips+='<i class="'+(i<=s[2]?'on':'')+'"></i>';
+    d.innerHTML='<div><b>'+s[0]+'</b><small>'+s[1]+'</small></div><div class="pips" aria-hidden="true">'+pips+'</div>';
+    box.appendChild(d);
+  });
+  var svg=document.getElementById('mask'),pupils=svg.querySelectorAll('.pupil'),base=[[98,154],[202,154]];
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  window.addEventListener('mousemove',function(e){
+    var r=svg.getBoundingClientRect(),sc=r.width/300;
+    pupils.forEach(function(p,i){
+      var cx=r.left+base[i][0]*sc,cy=r.top+base[i][1]*sc;
+      var a=Math.atan2(e.clientY-cy,e.clientX-cx),d=Math.min(14,Math.hypot(e.clientX-cx,e.clientY-cy)/12);
+      p.setAttribute('cx',base[i][0]+Math.cos(a)*d);p.setAttribute('cy',base[i][1]+Math.sin(a)*d*.7);
+    });
+  });
+})();
+</script>
+</body>
+</html>
